@@ -1,0 +1,65 @@
+{
+  "api_key": "",
+  "app_id": "1089",
+  "account_id": "",
+  "settings": {
+    "base_lot_size": 0.01,
+    "max_open_trades": 10,
+    "auto_lot_adjustment": true,
+    "selected_symbol": "R_100",
+    "preferred_duration": 5,
+    "preferred_unit": "t",
+    "trade_cooldown": 0.5,
+    "max_trades_per_minute": 50,
+    "risk_management": {
+      "max_daily_loss": 200,
+      "max_consecutive_losses": 5,
+      "daily_profit_target": 500
+    },
+    "lot_management": {
+      "aggressive_growth": true,
+      "lot_multiplier": 1.0,
+      "min_lot_size": 0.01,
+      "max_lot_size": 20.0,
+      "profit_boost_factor": 2.0
+    },
+    "strategy_params": {
+      "volatility_indices": {
+        "ma_fast": 2,
+        "ma_slow": 8,
+        "volatility_period": 6,
+        "momentum_period": 4,
+        "spike_threshold": 1.2,
+        "recovery_target": 0.2,
+        "profit_lock": 0.1,
+        "trailing_stop": 0.08,
+        "preferred_duration": 5,
+        "preferred_unit": "t"
+      },
+      "boom_crash": {
+        "ma_fast": 1,
+        "ma_slow": 5,
+        "volatility_period": 4,
+        "momentum_period": 3,
+        "spike_threshold": 1.5,
+        "recovery_target": 0.3,
+        "profit_lock": 0.15,
+        "trailing_stop": 0.12,
+        "preferred_duration": 5,
+        "preferred_unit": "t"
+      },
+      "forex": {
+        "ma_fast": 3,
+        "ma_slow": 10,
+        "volatility_period": 8,
+        "momentum_period": 6,
+        "spike_threshold": 0.8,
+        "recovery_target": 0.15,
+        "profit_lock": 0.08,
+        "trailing_stop": 0.06,
+        "preferred_duration": 15,
+        "preferred_unit": "s"
+      }
+    }
+  }
+}
